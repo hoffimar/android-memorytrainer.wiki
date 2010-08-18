@@ -1,6 +1,6 @@
 h1. News
 
-Version 1.0.2 contains a Chinese translation by http://goapk.com
+Version 1.0.2 contains a Chinese translation by [[http://goapk.com]]
 
 h1. App Description
 
