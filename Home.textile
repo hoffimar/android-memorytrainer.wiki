@@ -18,7 +18,7 @@ Choose 'Loci Method Demo' from the main screen and work through it.
 h2. Working with Longer Numbers
 
 Choose "Generate new number" from the main menu. To get items for the numbers to memorize, you need to maintain your personal list of 100 items (see below).
-[[pics/generate_new_1.0.1.png]]
+[[generate_new_1.0.1.png]]
 
 
 Click on "Type in last number" to type in the generated number again from your memory:
