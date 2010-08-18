@@ -1,1 +1,1 @@
-Welcome to the android-memorytrainer wiki!
+The app android-memorytrainer helps you in training the method of loci (http://en.wikipedia.org/wiki/Method_of_loci). You basically set up a list of 100 items and then to memorize many 2-digit numbers you create a story that uses these items. The list of 100 items currently has to be maintained in a Google docs spreadsheet with the name "MemorizeIt". The app downloads the items.
