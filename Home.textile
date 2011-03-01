@@ -1,6 +1,10 @@
 h1. News
 
-Version 1.0.2 contains a Chinese translation by [[http://goapk.com]]
+
+h2. 2011-02-28
+Version 1.1.0 released:
+* You can now limit the range from which the numbers to be remembered are taken in the new settings menu (e.g. to only generate numbers between 1 and 20)
+* Chinese translation by [[http://goapk.com]]
 
 h1. App Description
 
