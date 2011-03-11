@@ -45,3 +45,11 @@ h2. Statistics
 
 Click on statistics in the main menu.
 [[stats.png]]
+
+
+h1. Other Projects
+
+Android Timer App: [[http://android-timer.appspot.com/]]
+
+Android app translator: [[http://app-translator.appspot.com/]]
+
