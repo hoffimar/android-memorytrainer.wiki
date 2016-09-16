@@ -1,3 +1,5 @@
+[![Flattr this git repo](http://api.flattr.com/button/flattr-badge-large.png)](https://flattr.com/submit/auto?user_id=hoffimar&url=https://github.com/hoffimar/android-memorytrainer&title=Android%20Loci%20Method%20Trainer&language=en_US&tags=github,android&category=software)
+
 h1. News
 
 
